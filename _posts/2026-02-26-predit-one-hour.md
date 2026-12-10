@@ -4,7 +4,7 @@ title: "Can a machine learning model predict whether an extreme rainfall event w
 date: 2026-02-26 00:00:00 +0800
 categories: [Machine Learning]
 tags: [hydrology, python, code, machine learning]
-image: /pictures/predict-rain-hour/post_picture.png
+image: /pictures/predict-rain-hour/post_picture.webp
 math: true
 mermaid: true
 
@@ -160,7 +160,7 @@ linkStyle default stroke-width:3px
 
 
 
-!["figure number 1"](/pictures/predict-rain-hour/nan_vs_rain.png)
+!["figure number 1"](/pictures/predict-rain-hour/nan_vs_rain.webp)
 
 
 A three-step strategy was designed to **preserve all rainy observations** (critical for rare-event modeling):
@@ -193,10 +193,10 @@ Starting from 7 base variables (with WD decomposed into WD_sin and WD_cos), **91
 
 **Leakage prevention:** All rain-derived features are computed on `Rain.shift(1)` to ensure the current timestep's rainfall (which contributes to the target) is never included as a feature.
 
-!["figure number 2"](/pictures/predict-rain-hour/feature_correlation_heatmap.png)
+!["figure number 2"](/pictures/predict-rain-hour/feature_correlation_heatmap.webp)
 
 
-!["figure number 3"](/pictures/predict-rain-hour/top20_feature_correlations.png)
+!["figure number 3"](/pictures/predict-rain-hour/top20_feature_correlations.webp)
 
 
 
@@ -324,7 +324,7 @@ The regularization parameter _C_ was selected by training models across C = {0.0
 
 **C = 0.001** was selected as it achieved the highest validation F1 and PR-AUC, while converging 15x faster than C = 1.0.
 
-!["figure number 4"](/pictures/predict-rain-hour/lr_learning_curve.png)
+!["figure number 4"](/pictures/predict-rain-hour/lr_learning_curve.webp)
 
 
 
@@ -348,7 +348,7 @@ The regularization parameter _C_ was selected by training models across C = {0.0
 
 **Interpretation:** The model correctly identified **453 out of 536** extreme events (84.5% recall), at the cost of **9,691 false alarms**. The PR-AUC of 0.1047 represents a **25.5x improvement** over a random baseline (0.0041).
 
-!["figure number 5"](/pictures/predict-rain-hour/logistic_regression_evaluation.png)
+!["figure number 5"](/pictures/predict-rain-hour/logistic_regression_evaluation.webp)
 
 
 ### 4.4 Test Set Performance
@@ -361,7 +361,7 @@ The regularization parameter _C_ was selected by training models across C = {0.0
 |**ROC-AUC**|0.9216|
 |**PR-AUC**|0.0949 (baseline = 0.0042)|
 
-!["figure number 6"](/pictures/predict-rain-hour/lr_test_final_evaluation.png)
+!["figure number 6"](/pictures/predict-rain-hour/lr_test_final_evaluation.webp)
 
 
 **Confusion Matrix (Test Set):**
@@ -415,7 +415,7 @@ The default classification threshold of 0.5 was analyzed against alternative thr
 
 The analysis reveals that lowering the threshold substantially increases recall at the cost of more false alarms, while precision remains low at all thresholds. The default threshold of 0.5 was retained for this baseline model; optimal threshold selection is deferred to the final deployed model.
 
-!["figure number 7"](/pictures/predict-rain-hour/lr_threshold_tuning.png)
+!["figure number 7"](/pictures/predict-rain-hour/lr_threshold_tuning.webp)
 
 ### 4.7 Feature Coefficients -- What the Model Learned
 
@@ -446,7 +446,7 @@ The top 20 features by absolute coefficient magnitude reveal the atmospheric sig
 
 **Model intercept (bias):** -2.0022 (the model starts with a strong prior toward "no extreme event", consistent with the 0.33% base rate).
 
-!["figure number 8"](/pictures/predict-rain-hour/lr_coefficients.png)
+!["figure number 8"](/pictures/predict-rain-hour/lr_coefficients.webp)
 
 **Physical interpretation:** The model has learned a coherent meteorological story:
 

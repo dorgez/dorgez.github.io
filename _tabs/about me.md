@@ -103,7 +103,7 @@ section {
     <p class="feature-text">Water engineer, master diver, and data enthusiast. I build data-driven solutions for hydrology challenges and explore the underwater world whenever I can.</p>
   </div>
   <div style="flex: 0.7;" class="flex-image">
-    <img src="../pictures/aboutme/cropped_image_enhanced.png" alt="Dor G" style="max-width: 100%; height: auto; border-radius: 50%;">
+    <img src="../pictures/aboutme/cropped_image_enhanced.webp" alt="Dor G" style="max-width: 100%; height: auto; border-radius: 50%;">
   </div>
 </div>
 
@@ -113,7 +113,7 @@ section {
 
 <div style="display: flex; align-items: center; margin-bottom: 20px;" class="flex-container">
   <div style="flex: 0.7; margin-right: 20px;" class="flex-image">
-    <img src="../pictures/aboutme/13228018933 (1).png" alt="At work" style="max-width: 100%; height: auto; border-radius: 50%;">
+    <img src="../pictures/aboutme/13228018933 (1).webp" alt="At work" style="max-width: 100%; height: auto; border-radius: 50%;">
   </div>
   <div style="flex: 1.3;" class="flex-text">
     <p class="feature-text">I work as a hydrology consultant specializing in urban runoff management. On the side, I write Python, dive into data science, and share what I learn here.</p>
