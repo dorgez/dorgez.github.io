@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Reading a growing city from the air: a hand-built U-Net measures how two decades of building in Modi'in raised the design peak flow"
-date: 2026-12-10 00:00:00 +0800
+date: 2026-12-10 00:00:00 +0200
 categories: [Machine Learning]
 tags: [hydrology, python, code, machine learning]
 image: /pictures/modiin-unet/Gemini_Generated_Image_8a5lz98a5lz98a5l.jpeg
