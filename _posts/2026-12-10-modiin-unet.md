@@ -667,39 +667,27 @@ responsible for the content.
 
 Arnold, C. L., Jr., & Gibbons, C. J. (1996). Impervious surface coverage: The emergence of a key
 environmental indicator. *Journal of the American Planning Association, 62*(2), 243–258.
-https://doi.org/10.1080/01944369608975688
+<https://doi.org/10.1080/01944369608975688>
 
 Breiman, L. (2001). Random forests. *Machine Learning, 45*(1), 5–32.
-https://doi.org/10.1023/A:1010933404324
+<https://doi.org/10.1023/A:1010933404324>
 
 Kuichling, E. (1889). The relation between the rainfall and the discharge of sewers in populous
 districts. *Transactions of the American Society of Civil Engineers, 20*(1), 1–56.
-https://doi.org/10.1061/TACEAT.0000694
+<https://doi.org/10.1061/TACEAT.0000694>
 
 Loshchilov, I., & Hutter, F. (2019). Decoupled weight decay regularization. *International
-Conference on Learning Representations (ICLR 2019)*. https://doi.org/10.48550/arXiv.1711.05101
+Conference on Learning Representations (ICLR 2019)*. <https://doi.org/10.48550/arXiv.1711.05101>
 
 Milletari, F., Navab, N., & Ahmadi, S.-A. (2016). V-Net: Fully convolutional neural networks for
 volumetric medical image segmentation. In *2016 Fourth International Conference on 3D Vision
-(3DV)* (pp. 565–571). IEEE. https://doi.org/10.1109/3DV.2016.79
+(3DV)* (pp. 565–571). IEEE. <https://doi.org/10.1109/3DV.2016.79>
 
 Ronneberger, O., Fischer, P., & Brox, T. (2015). U-Net: Convolutional networks for biomedical
 image segmentation. In *Medical Image Computing and Computer-Assisted Intervention (MICCAI 2015)*
 (Lecture Notes in Computer Science, Vol. 9351, pp. 234–241). Springer.
-https://doi.org/10.1007/978-3-319-24574-4_28
+<https://doi.org/10.1007/978-3-319-24574-4_28>
 
 Xia, J., Yokoya, N., Adriano, B., & Broni-Bediako, C. (2023). OpenEarthMap: A benchmark dataset
 for global high-resolution land cover mapping. In *Proceedings of the IEEE/CVF Winter Conference on
-Applications of Computer Vision (WACV)* (pp. 6254–6264). https://doi.org/10.48550/arXiv.2210.10732
-
-## Appendix: where each number comes from
-
-| Item | File |
-|---|---|
-| Validation metrics of every run | `reports/results.csv`, `outputs/runs/<run>/`; the three-seed average: `scripts/evaluate_ensemble.py`, `outputs/runs/20261209-185312_unet_1m_blur_ens3/` |
-| Old-photo check (Figure 10) | `scripts/article_figures.py`, from the maps in `outputs/israel/1st_*`, `outputs/israel/seeds/` and `outputs/israel/city_ens3/` |
-| City maps, C, V and Q per year and area | `outputs/israel/city_ens3/summary.csv`, `locations_same_ground.csv` (made by `scripts/city_map.py` with the three seeds, listed in `run_info.yaml`) |
-| Roofs against OpenStreetMap | `outputs/israel/city_ens3/osm_check/` |
-| Every number in the text | `scripts/article_numbers.py` prints them from the files above |
-| All figures | `scripts/article_figures.py` draws figures 1 to 3, 5, 7, 8, 10, 13 and 15 and collects the rest: Figure 12 and the overlaps from `scripts/article_locations_map.py`; Figures 11 and 14 from `scripts/city_map.py` and Figure 16 from `scripts/stable_look.py`, all from the three-seed maps in `outputs/israel/city_ens3/`; Figures 4, 6 and 9 from the OpenEarthMap steps (`reports/figures/`, `outputs/figures/`) |
-| Full run-by-run record | `outputs/PROJECT_REPORT.md` |
+Applications of Computer Vision (WACV)* (pp. 6254–6264). <https://doi.org/10.48550/arXiv.2210.10732>
