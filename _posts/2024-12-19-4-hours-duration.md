@@ -4,7 +4,7 @@ title: "When Statistics Tell Different Stories: The Remarkable Rain Event in Nor
 date: 2024-12-19 00:00:00 +0800
 categories: [Hydrology]
 tags: [hydrology, python, code, climate]
-image: /pictures/4-hours-duration/Copy of Copy of Hydrology.png
+image: /pictures/4-hours-duration/Copy of Copy of Hydrology.webp
 math: true
 
 
@@ -67,7 +67,7 @@ _*Table 1* :Historical Annual Maximum Series for 4-hour rainfall events at Zichr
 
 
 
-![Figure 2: (1) is the rain data histogram with the fitted GEV distribution (PDF) function. (2) is the GEV distribution CDF with the ECDF of the data for the KS-test result](/pictures/4-hours-duration/4-hours-duration-hytographh.png) 
+![Figure 2: (1) is the rain data histogram with the fitted GEV distribution (PDF) function. (2) is the GEV distribution CDF with the ECDF of the data for the KS-test result](/pictures/4-hours-duration/4-hours-duration-hytographh.webp) 
 
 
 

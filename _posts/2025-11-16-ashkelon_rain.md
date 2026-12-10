@@ -43,14 +43,14 @@ On November 14, 2025, Ashkelon Port experienced a rainfall event that overwhelme
 | **90 min**  | **63.2** | 16.5 | 23.5 | 29.0  | 34.5  | 36.3  | 42.0  | 48.0   | 55.0   | 65.0   | **~450 years**     |
 | **120 min** | **64.4** | 19.0 | 26.5 | 32.5  | 39.0  | 41.0  | 47.3  | 54.5   | 62.5   | 74.0   | **~150 years**     |
 
-![Figure 1: IDF curves comparison](/pictures/ashkelon_pics/Pasted%20image%2020251116141726.png) 
+![Figure 1: IDF curves comparison](/pictures/ashkelon_pics/Pasted%20image%2020251116141726.webp) 
 *Figure 1: IDF curves comparison*
-![Figure 2: Rainfall Hyetograph and intensity](/pictures/ashkelon_pics/Pasted%20image%2020251116150705.png) 
+![Figure 2: Rainfall Hyetograph and intensity](/pictures/ashkelon_pics/Pasted%20image%2020251116150705.webp) 
 *Figure 2: Rainfall Hyetograph and intensity*
 
 ## Rainfall Analysis Visualizations
 
-<img src="/pictures/ashkelon_pics/rain_analysis_plots.png" width="300" height="200" alt="figure3">
+<img src="/pictures/ashkelon_pics/rain_analysis_plots.webp" width="300" height="200" alt="figure3">
 
 
 *Figure 3: Comprehensive analysis showing hyetograph, cumulative rainfall, intensity patterns, probability distribution, hourly distribution, storm phases, intensity classification, and mass curve analysis **(click to make the picture bigger)***
@@ -105,9 +105,9 @@ The analysis reveals that current urban drainage infrastructure, designed for 5-
 ---
 
 
-<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153408.png" width="300" height="200" alt="flood1">
+<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153408.webp" width="300" height="200" alt="flood1">
 
-<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153502.png" width="300" height="200" alt="flood2">
+<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153502.webp" width="300" height="200" alt="flood2">
 
-<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153844.png" width="300" height="200" alt="flood3">
+<img src="/pictures/ashkelon_pics/Pasted%20image%2020251114153844.webp" width="300" height="200" alt="flood3">
 

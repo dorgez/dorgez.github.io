@@ -4,7 +4,7 @@ title: "Exploring the Mysteries of Barracuda Lake: A Diver's Paradise in Coron, 
 date: 2024-02-17 00:00:00 +0800
 categories: [Diving]
 tags: [diving, travel]
-image: /pictures/barracudalake/click_bait_baracuda_lake.png
+image: /pictures/barracudalake/click_bait_baracuda_lake.webp
 
 
 
@@ -14,7 +14,7 @@ Nestled in the heart of Coron, Philippines, Barracuda Lake stands as a testament
 **Salt and FreshWater**: Barracuda Lake is a unique blend of saltwater and freshwater, creating a dynamic environment, on the top of the lake (0-14 meters) there is freshwater after that your entering the saltwater part of the lake.
 
 **Thermocline**: One of the most intriguing aspects of Barracuda Lake is its sharp thermocline, which occurs at approximately 14~ meters depth. Here, the water undergoes a dramatic temperature change, transitioning from warm as it in the PH, around 28C~ to incredibly hot almost 40C~. This natural phenomenon adds a thrilling dimension to the dive, creating an otherworldly sensation as you descend and get hit with these hot water waves. Here is a graph from my diving PC that shows the temperature and the depth!
-![PCcccccccccccccc](/pictures/barracudalake/temptaure_graph.PNG)
+![PCcccccccccccccc](/pictures/barracudalake/temptaure_graph.webp)
 
 **Limestone Cliffs**: Surrounding the lake are majestic limestone cliffs, shrouded in mystery and mystique. These towering formations not only enhance the scenic beauty of the dive site but also contribute to its enchanting ambiance, evoking a sense of awe and wonder as you explore the underwater landscape.
 

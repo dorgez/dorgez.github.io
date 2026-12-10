@@ -85,7 +85,7 @@ countries (row 1). It then maps Modi'in in every photo year (row 2). The maps be
 runoff volume and peak flow (row 3), and the results are checked against ground that did not
 change, building outlines and facts I know about the city (row 4).
 
-![Figure 1](/pictures/modiin-unet/fig01_pipeline.png)
+![Figure 1](/pictures/modiin-unet/fig01_pipeline.webp)
 *Figure 1. The pipeline, from an aerial photo to a design peak flow. Row 1 teaches the model on
 open data. Row 2 runs it on GovMap photos of Modi'in. Row 3 turns the class maps into hydrology.
 Row 4 checks the results without Israeli hand labels.*
@@ -107,7 +107,7 @@ $$A_k = N_k\,a \tag{3}$$
 where $A_k$ is the area of class $k$ (m²), $N_k$ is the number of its pixels and $a$ is the area of
 one pixel, 1 m² here. A roof of 150 pixels at 1 m is 150 m². Figure 2 shows this on one tile.
 
-![Figure 2](/pictures/modiin-unet/fig02_pixel.png)
+![Figure 2](/pictures/modiin-unet/fig02_pixel.webp)
 *Figure 2. What a pixel is. Left: a 1 m validation tile from Las Vegas (OpenEarthMap). Second
 panel: a 24 m × 24 m zoom, where every square is one pixel and 1 m² of ground. Third: the hand
 label, one class per pixel, which is what the model learns from. Right: the answer of the model
@@ -158,7 +158,7 @@ A U-Net (Ronneberger et al., 2015) is a neural network built for exactly this jo
 picture, and it returns a class for every pixel. Figure 3 shows its shape, which looks like the
 letter U.
 
-![Figure 3](/pictures/modiin-unet/fig03_unet.png)
+![Figure 3](/pictures/modiin-unet/fig03_unet.webp)
 *Figure 3. The U-Net used here, written by hand in PyTorch. Blue blocks: the
 encoder, which shrinks the picture four times. Yellow: the bottleneck. Orange: the decoder, which
 grows it back. Dashed arrows: skip connections.*
@@ -211,7 +211,7 @@ The classes are very unequal (Figure 4): green & soil covers 41.4% of the traini
 developed 18.9%, roof 17.3%, agriculture 12.4%, road 6.8% and water only 3.3%. A model that never
 predicts water loses little accuracy, which is why the loss function matters (section 3.4).
 
-![Figure 4](/pictures/modiin-unet/fig04_class_share.png)
+![Figure 4](/pictures/modiin-unet/fig04_class_share.webp)
 *Figure 4. Share of each class in the training pixels.*
 
 GovMap exports are about 1 m per pixel. I resampled every OpenEarthMap tile to 1 m before
@@ -221,7 +221,7 @@ training (section 3.4 shows why).
 
 Training repeats one step thousands of times (Figure 5).
 
-![Figure 5](/pictures/modiin-unet/fig05_training_step.png)
+![Figure 5](/pictures/modiin-unet/fig05_training_step.webp)
 *Figure 5. One training step. The loop on the right runs 3,690 times in a 30-epoch run.*
 
 1. From each training tile, take a random crop of 256 × 256 pixels (256 m × 256 m at 1 m)
@@ -258,7 +258,7 @@ and 30 epochs make 3,690 updates. Every five epochs the model is scored on the 3
 tiles, which it never trains on, and the best version is saved. A 30-epoch run takes about 16 to
 21 minutes on a GTX 1070 Ti graphics card.
 
-![Figure 6](/pictures/modiin-unet/fig06_blur_examples.png)
+![Figure 6](/pictures/modiin-unet/fig06_blur_examples.webp)
 *Figure 6. Blur and noise augmentation: one training crop (left) and random softened versions of
 it, as the model sees them during training.*
 
@@ -266,7 +266,7 @@ Figure 7 shows the learning itself. The training loss falls quickly in the first
 then slowly. The validation score climbs with it. Every 30-epoch run reached its best score at its
 last epoch, so the models were still improving when training stopped.
 
-![Figure 7](/pictures/modiin-unet/fig07_learning_curves.png)
+![Figure 7](/pictures/modiin-unet/fig07_learning_curves.webp)
 *Figure 7. How the model learned (OpenEarthMap at 1 m, seed 42). Left: training loss for every
 epoch. Middle: validation mIoU every five epochs; the dotted line is the Random Forest. Right:
 validation IoU of the water class.*
@@ -292,7 +292,7 @@ where $f_t$ is the true impervious share of tile $t$ in percent, $\hat{f}_t$ is 
 and $T$ is the number of tiles (334). Because the score of a neural network depends on its random
 start, the main runs were repeated with three seeds.
 
-![Figure 8](/pictures/modiin-unet/fig08_models.png)
+![Figure 8](/pictures/modiin-unet/fig08_models.webp)
 *Figure 8. Every model on the 334 validation tiles. Left: mIoU with the spread over three seeds.
 Right: the impervious-share error in percentage points. The top group is scored at the native
 0.25 to 0.5 m resolution, the bottom group at 1 m. Orange: the three blurred seeds averaged into
@@ -303,7 +303,7 @@ points on average, with a bias of +7.4 points: it called too much of every tile 
 by labelling dark pixels and shadows as road (16.8% predicted against 6.5% true). Its maps are
 salt-and-pepper noise (Figure 9).
 
-![Figure 9](/pictures/modiin-unet/fig09_rf_vs_unet.png)
+![Figure 9](/pictures/modiin-unet/fig09_rf_vs_unet.webp)
 *Figure 9. Four validation tiles (OpenEarthMap): photo, hand label, Random Forest, and the first
 U-Net. The forest decides pixel by pixel; the U-Net sees whole buildings and streets.*
 
@@ -332,7 +332,7 @@ little (59%). Blur and noise during training raised it to 85% for all three seed
 on validation: mIoU 0.512 ± 0.005 and an impervious-share error of 5.3 points (the mean and spread
 of the three seeds), against 0.524 ± 0.003 and 4.9 points without blur.
 
-![Figure 10](/pictures/modiin-unet/fig10_old_photo_check.png)
+![Figure 10](/pictures/modiin-unet/fig10_old_photo_check.webp)
 *Figure 10. Consistency check between years on the first Modi'in neighbourhood, built before 2003.
 Left: share of each model's 2026 roofs that it also finds in the 2003 photo (2 m tolerance).
 Right: the change in impervious share between the two photos, which should be zero. One dot per
@@ -406,7 +406,7 @@ other ways:
 
 ### 4.1 Modi'in in 2003 and 2026
 
-![Figure 11](/pictures/modiin-unet/fig11_then_vs_now.png)
+![Figure 11](/pictures/modiin-unet/fig11_then_vs_now.webp)
 *Figure 11. Modi'in in 2003 and 2026 on the ground mapped in every year: GovMap orthophotos (top)
 and the predicted classes (bottom). Imagery: GovMap, Survey of Israel.*
 
@@ -432,7 +432,7 @@ Section 4.3 looks at the change between the two years and at how much of it come
 
 Five areas were empty or almost empty in 2003 and are built today. Figure 12 shows where they are.
 
-![Figure 12](/pictures/modiin-unet/fig12_locations_map.png)
+![Figure 12](/pictures/modiin-unet/fig12_locations_map.webp)
 *Figure 12. The 29 study areas over the model's land-cover maps of 2003 (left) and 2026 (right).
 Each outline is the ground an area was measured on in every year. Violet: the five areas built
 after 2003 (Table 3). Solid grey: the seventeen areas already built by 2003. Dashed: seven areas
@@ -448,7 +448,7 @@ not two independent confirmations.
 Figure 13 compares each new area with its own ground in 2003 and with the mean of the five photos
 from 2021 to 2026. Averaging five photos damps the year-to-year noise described in section 4.3.
 
-![Figure 13](/pictures/modiin-unet/fig13_growth_and_flow.png)
+![Figure 13](/pictures/modiin-unet/fig13_growth_and_flow.webp)
 *Figure 13. The five areas built after 2003 (violet) and the mean of the seventeen areas
 that were already built (grey). Left: impervious share in 2003 and in 2021 to 2026. Right: change
 in the 5-year design peak flow. The grey band is the photo noise on already-built ground. Imagery: GovMap, Survey of Israel.*
@@ -499,7 +499,7 @@ pavement, so $C$ is least certain in those years.
 
 ### 4.3 The city as a whole, and the noise from the photos
 
-![Figure 14](/pictures/modiin-unet/fig14_city_series.png)
+![Figure 14](/pictures/modiin-unet/fig14_city_series.webp)
 *Figure 14. The same 17.27 km² in every photo year: impervious share, weighted $C$, design peak flow
 $Q$ (shaded: the range from the class $C$ limits) and mean photo brightness. Imagery: GovMap, Survey of Israel.*
 
@@ -525,7 +525,7 @@ The other 5.6 m³/s is the surface change the model saw, mostly new roofs (3.6 m
 developed ground (1.9 m³/s), each counted against the green and soil it replaced. The line also
 zig-zags, and Figure 15 shows why.
 
-![Figure 15](/pictures/modiin-unet/fig15_noise_vs_change.png)
+![Figure 15](/pictures/modiin-unet/fig15_noise_vs_change.webp)
 *Figure 15. Impervious share of each area over the years. Grey: the seventeen areas already built
 by 2003 (thin lines) and their mean (thick). Violet: the five areas built after 2003. Imagery: GovMap, Survey of Israel.*
 
@@ -546,7 +546,7 @@ second effect, paving called green & soil: in the dark, low-sun 2026 photo, long
 streets and paving are called green & soil (the flipped pixels are dark but not green), and in the
 hazy 2022 photo, pale paving and dirt are called green & soil as well.
 
-![Figure 16](/pictures/modiin-unet/fig16_side_by_side.png)
+![Figure 16](/pictures/modiin-unet/fig16_side_by_side.webp)
 *Figure 16. A 250 m × 250 m block of houses in area 1.4, built before 2003, in 2021, 2022, 2025 and
 2026: photos, predicted classes and OpenStreetMap outlines. The photos show no construction, but
 the mapped impervious share goes 61%, 34%, 66%, 34%. The ground did not change; the photos did

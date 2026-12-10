@@ -4,7 +4,7 @@ title: "Mastering AutoHotkey (AHK): A Beginner's Guide to Automation With a Vide
 date: 2025-01-25 00:00:00 +0800
 categories: [Tech]
 tags: [tech, productivity, code]
-image: /pictures/AHK-productivity/AHK_banner_for_website.png
+image: /pictures/AHK-productivity/AHK_banner_for_website.webp
 
 
 
