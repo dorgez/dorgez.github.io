@@ -116,9 +116,9 @@ comments:
   # Giscus options › https://giscus.app
   giscus:
     repo: dorgez/dorgez.github.io
-    repo_id: R_kgDOQWxlXA
+    repo_id: R_kgDOWea41Q
     category: Announcements
-    category_id: DIC_kwDOQWxlXM4C3Sbq
+    category_id: DIC_kwDOWea41c4DOKUI
     mapping: # optional, default to 'pathname'
     strict: # optional, default to '0'
     input_position: # optional, default to 'bottom'
