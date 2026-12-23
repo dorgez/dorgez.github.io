@@ -2,6 +2,7 @@
 # Run after adding photos to pictures/infinity-scroll:
 #   powershell -ExecutionPolicy Bypass -File tools\make-photo-thumbs.ps1
 # Originals are never changed. A photo without a thumbnail still shows, just slower.
+# It does not remove metadata: a phone photo can hold GPS, date and phone model, so strip that before adding it.
 # Reads JPG, PNG and GIF. WebP and AVIF are skipped (Windows PowerShell cannot open them).
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
